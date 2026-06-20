@@ -9,6 +9,11 @@ from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import accuracy_score, classification_report, confusion_matrix
 from xgboost import XGBClassifier
 
+"""
+TODO:
+[] add MLP
+"""
+
 RAW_VERSION = "1"
 PROCESSED_VERSION = "1"
 
