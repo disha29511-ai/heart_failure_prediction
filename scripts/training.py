@@ -102,8 +102,8 @@ def train_svm(X_train, X_test, y_train, y_test, kernel, save_output=True, save_m
     timestamp = get_timestamp()
     svm_model = SVC(
         random_state=42,
-        probability=True
-        kernel = kernel
+        probability=True,
+        kernel=kernel
     )
 
     svm_model.fit(X_train, y_train)
